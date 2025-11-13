@@ -1,0 +1,22 @@
+2025-10-25 10:51:44
+{
+    "userSecretKey": "hsu537r4-g505-s4jf-kgs1-aw9ypgfqj47v",
+    "categoryCode": "9e2u0sh8",
+    "billName": "Booking_17",
+    "billDescription": "Food Court on 25-10-2025",
+    "billPriceSetting": 1,
+    "billPayorInfo": 1,
+    "billAmount": 12300,
+    "billReturnUrl": "http:\/\/localhost\/facility_booking-main\/payment-return.php",
+    "billCallbackUrl": "http:\/\/localhost\/facility_booking-main\/payment-callback.php",
+    "billExternalReferenceNo": "BOOKING_17",
+    "billTo": "Chan",
+    "billEmail": "taiyuchan04@gmail.com",
+    "billPhone": "",
+    "billSplitPayment": 0,
+    "billSplitPaymentArgs": "",
+    "billPaymentChannel": "2",
+    "billContentEmail": "Thank you for booking Food Court!",
+    "billChargeToCustomer": "1"
+}
+

@@ -70,6 +70,7 @@ function login()
             handleError("Invalid credentials. Please try again.", $role);
         }
 
+		// use the original password to login but not hash password
         $row = $result->fetch_assoc();
         $hashedPassword = $row['password'];
 
